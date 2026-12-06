@@ -28,8 +28,18 @@ Le nœud utilise les dossiers de LoRA déjà configurés dans ComfyUI, dont `mod
 
 1. Reliez les sorties **MODEL** et **CLIP** de votre chargeur de checkpoint au hub. Branchez ensuite la sortie **MODEL** du hub au sampler et sa sortie **CLIP** aux encodeurs de prompt. Avec un chargeur de modèle seul, vous pouvez laisser **CLIP** libre ou y connecter un encodeur séparé.
 2. Cliquez sur une vignette de la **Bibliothèque**. Le LoRA apparaît à gauche dans la **Sélection active**. Le bouton **Activé** permet de le désactiver. **Solo** permet d’essayer un seul LoRA tout en gardant les autres dans la liste.
-3. Réglez la force avec le curseur ou saisissez une valeur. **Liées** ajuste MODEL et CLIP ensemble. **Séparées** permet de les régler indépendamment. La plage marquée indique le minimum et le maximum conseillés. Le trait doré indique la force conseillée lorsqu’elle est connue.
+3. Réglez la force avec le curseur ou saisissez une valeur. **Liées** ajuste MODEL et CLIP ensemble. **Séparées** permet de les régler indépendamment.
 4. Lancez une génération. Les LoRA activés s’appliquent dans l’ordre de la liste. Faites glisser une ligne ou utilisez ses flèches pour la déplacer.
+
+### Lire la barre de réglage du poids
+
+![Barre de réglage d’un LoRA avec la plage conseillée en vert, le curseur rond pour le poids choisi et le trait doré pour le poids conseillé](assets/857460857069.png)
+
+Lorsque l’auteur indique un poids minimum et un poids maximum sur Civitai, la **bande verte** s’étend entre ces deux valeurs sur la barre MODEL. Le **trait vertical doré** marque le poids conseillé par l’auteur lorsqu’il est connu. Le **curseur rond** indique le poids que vous avez choisi. Ces repères s’affichent aussi lorsque MODEL et CLIP sont liés.
+
+Si l’auteur ne fournit pas toutes les valeurs, ouvrez **Fiche → Mes poids conseillés**, complétez les champs **Minimum**, **Conseillé** ou **Maximum**, puis cliquez sur **Enregistrer mes réglages**.
+
+### Branchements
 
 | Branchement | Données transmises |
 | --- | --- |

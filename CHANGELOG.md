@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 · 2026-12-06
+
+- Added an illustrated guide to the strength slider in English and French, including how to enter missing weight recommendations manually.
+
 ## 1.0.0 · 2026-12-06
 
 First public release of 🧩 LoRA Discovery Hub for ComfyUI.

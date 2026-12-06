@@ -79,8 +79,11 @@ function install(node) {
     const root = document.createElement("div");
     root.className = "ldh";
     root.lang = useComfyLocale(app);
+    const supportLabel = t("Soutenir Light_x02 sur Ko-fi");
     root.innerHTML = `
       <header class="ldh-bar"><strong class="ldh-brand"><i aria-hidden="true"><b></b><b></b><b></b></i>LoRA Discovery Hub</strong>
+        <a class="ldh-support" href="https://ko-fi.com/light_x02" target="_blank" rel="noopener noreferrer"
+          draggable="false" title="${supportLabel}" aria-label="${supportLabel}"><span aria-hidden="true">☕︎</span> Ko-fi</a>
         <button type="button" class="ldh-refresh">${t("Actualiser")}</button></header>
       <div class="ldh-columns"><div class="ldh-sidebar">
       <section class="ldh-selection"><h3 class="ldh-heading ldh-selection-title"></h3>
@@ -441,11 +444,11 @@ function install(node) {
 
     const cleanupNavigation = installCanvasNavigation(root, rowsEl);
     for (const type of ["pointerdown", "mousedown", "click", "dblclick"]) {
-        root.addEventListener(type, e => { if (!e.button && e.target.closest("button,input,select,summary,[draggable]")) e.stopPropagation(); });
+        root.addEventListener(type, e => { if (!e.button && e.target.closest("a[href],button,input,select,summary,[draggable]")) e.stopPropagation(); });
     }
     for (const type of ["keydown", "keyup"]) {
         root.addEventListener(type, e => {
-            if (!e.target.closest("button,input,select,summary")) return;
+            if (!e.target.closest("a[href],button,input,select,summary")) return;
             if (e.ctrlKey || e.metaKey) {
                 if (!e.target.matches("input") || !["a","c","v","x","y","z"].includes(e.key.toLowerCase())) return;
             }

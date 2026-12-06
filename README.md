@@ -28,8 +28,18 @@ The node uses the LoRA folders already configured in ComfyUI, including `models/
 
 1. Connect the checkpoint loader’s **MODEL** and **CLIP** outputs to the hub. Connect the hub’s **MODEL** to your sampler and its **CLIP** to your prompt encoders. With a model-only loader, you can leave **CLIP** disconnected or supply a separate text encoder.
 2. Click a thumbnail in **Library**. The LoRA appears in **Active selection** on the left. Click **Enabled** to toggle it, or use **Solo** to audition one LoRA while keeping the rest of the stack.
-3. Adjust its strength with the slider or type a value. **Linked** moves MODEL and CLIP together. Switch to **Separate** for independent values. The marked range shows the recommended minimum and maximum, and a gold tick marks the recommended strength when available.
+3. Adjust its strength with the slider or type a value. **Linked** moves MODEL and CLIP together. Switch to **Separate** for independent values.
 4. Queue your workflow. Enabled rows apply in their displayed order. Drag a row or use its arrows to change that order.
+
+### Reading the strength slider
+
+![LoRA strength slider showing the green recommended range, the round handle for the current weight and the gold marker for the recommended weight](assets/857460857069.png)
+
+When the author provides both a minimum and a maximum weight on Civitai, the **green band** on the MODEL slider spans that range. The **gold vertical line** marks the author’s recommended weight when available. The **round handle** shows the weight you have selected. These guides also appear when MODEL and CLIP are linked.
+
+If the author leaves any of these values out, open **Details → My recommended weights**, enter the missing values under **Minimum**, **Recommended** or **Maximum**, then click **Save my settings**.
+
+### Connections
 
 | Connection | What it carries |
 | --- | --- |

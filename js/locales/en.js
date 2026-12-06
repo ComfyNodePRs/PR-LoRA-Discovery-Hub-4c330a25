@@ -1,4 +1,5 @@
 export default {
+    "Soutenir Light_x02 sur Ko-fi": "Support Light_x02 on Ko-fi",
     "Autres profils à inclure dans le workflow": "Additional profiles to include in the workflow",
     "Plusieurs LoRA ont porté ce nom. Sélectionne à nouveau le fichier : {name}": "Several LoRAs have used this name. Select the file again: {name}",
     "Actualiser": "Refresh",

@@ -1,6 +1,6 @@
 [project]
 name = "lora-discovery-hub"
-version = "1.0.0"
+version = "1.0.1"
 description = "Browse local LoRAs in ComfyUI, adjust model and CLIP strengths, and recall selections by checkpoint."
 readme = "README.md"
 dependencies = ["aiohttp", "Pillow>=9.1", "safetensors"]
