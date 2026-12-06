@@ -16,7 +16,7 @@
 
 1. Open a terminal in your ComfyUI `custom_nodes` folder and run the command below.
 2. Restart ComfyUI, then refresh the browser tab.
-3. Double-click the canvas and search for **LoRA Discovery Hub**. The node also appears under **Lightx02 → Discovery Hub**.
+3. Double-click the canvas and search for **LoRA Discovery Hub**. The node also appears under **💡Lightx02 → LoRA**.
 
 ```sh
 git clone https://github.com/Light-x02/LoRA-Discovery-Hub.git

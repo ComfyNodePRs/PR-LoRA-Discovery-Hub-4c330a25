@@ -35,7 +35,7 @@ class LoRADiscoveryHub(io.ComfyNode):
         return io.Schema(
             node_id="LoRADiscoveryHub",
             display_name="🧩 LoRA Discovery Hub",
-            category="Lightx02/Discovery Hub",
+            category="💡Lightx02/LoRA",
             inputs=[
                 io.Model.Input("model"),
                 io.Clip.Input("clip", optional=True),

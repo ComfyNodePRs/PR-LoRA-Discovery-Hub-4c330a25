@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 · 2026-12-06
+
+- Moved LoRA Discovery Hub into **💡Lightx02 → LoRA** in the ComfyUI node menu, alongside the other Lightx02 nodes.
+
 ## 1.0.1 · 2026-12-06
 
 - Added an illustrated guide to the strength slider in English and French, including how to enter missing weight recommendations manually.

@@ -16,7 +16,7 @@
 
 1. Ouvrez un terminal dans le dossier `custom_nodes` de ComfyUI et exécutez la commande ci-dessous.
 2. Redémarrez ComfyUI, puis actualisez l’onglet du navigateur.
-3. Double-cliquez sur le canevas et recherchez **LoRA Discovery Hub**. Le nœud figure aussi dans **Lightx02 → Discovery Hub**.
+3. Double-cliquez sur le canevas et recherchez **LoRA Discovery Hub**. Le nœud figure aussi dans **💡Lightx02 → LoRA**.
 
 ```sh
 git clone https://github.com/Light-x02/LoRA-Discovery-Hub.git
