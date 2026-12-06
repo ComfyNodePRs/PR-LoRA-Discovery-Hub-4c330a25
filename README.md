@@ -10,6 +10,10 @@
 
 ## Install
 
+**ComfyUI Manager** · Search for `lora-discovery-hub`, select the package by **lightx02**, and click **Install**. Restart ComfyUI and refresh your browser. You can also install it with `comfy node install lora-discovery-hub`.
+
+**Manual installation with Git**
+
 1. Open a terminal in your ComfyUI `custom_nodes` folder and run the command below.
 2. Restart ComfyUI, then refresh the browser tab.
 3. Double-click the canvas and search for **LoRA Discovery Hub**. The node also appears under **Lightx02 → Discovery Hub**.

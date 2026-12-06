@@ -1,0 +1,15 @@
+[project]
+name = "lora-discovery-hub"
+version = "1.0.0"
+description = "Browse local LoRAs in ComfyUI, adjust model and CLIP strengths, and recall selections by checkpoint."
+readme = "README.md"
+dependencies = ["aiohttp", "Pillow>=9.1", "safetensors"]
+
+[project.urls]
+Repository = "https://github.com/Light-x02/LoRA-Discovery-Hub"
+Documentation = "https://github.com/Light-x02/LoRA-Discovery-Hub#readme"
+Issues = "https://github.com/Light-x02/LoRA-Discovery-Hub/issues"
+
+[tool.comfy]
+PublisherId = "lightx02"
+DisplayName = "🧩 LoRA Discovery Hub"
