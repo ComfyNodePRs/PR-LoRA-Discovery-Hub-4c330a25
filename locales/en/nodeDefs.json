@@ -1,0 +1,11 @@
+{
+  "LoRADiscoveryHub": {
+    "inputs": {
+      "selection": { "name": "Selection" }
+    },
+    "outputs": {
+      "2": { "name": "trigger_words", "tooltip": "Connect to Prompt Studio." },
+      "3": { "name": "applied_loras", "tooltip": "JSON list of applied LoRAs in loading order for Export Studio." }
+    }
+  }
+}

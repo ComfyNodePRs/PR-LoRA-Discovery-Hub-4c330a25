@@ -1,0 +1,19 @@
+{
+  "LoRADiscoveryHub": {
+    "inputs": {
+      "selection": {
+        "name": "선택 항목"
+      }
+    },
+    "outputs": {
+      "2": {
+        "name": "트리거 단어",
+        "tooltip": "Prompt Studio에 연결합니다."
+      },
+      "3": {
+        "name": "적용된 LoRA",
+        "tooltip": "실제로 적용된 LoRA를 불러온 순서대로 나열한 Export Studio용 JSON 목록입니다."
+      }
+    }
+  }
+}

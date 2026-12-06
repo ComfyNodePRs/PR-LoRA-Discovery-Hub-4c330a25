@@ -1,0 +1,19 @@
+{
+  "LoRADiscoveryHub": {
+    "inputs": {
+      "selection": {
+        "name": "選択内容"
+      }
+    },
+    "outputs": {
+      "2": {
+        "name": "トリガーワード",
+        "tooltip": "Prompt Studio に接続します。"
+      },
+      "3": {
+        "name": "適用済み LoRA",
+        "tooltip": "適用済みの LoRA を読み込み順に並べた、Export Studio 用の JSON リストです。"
+      }
+    }
+  }
+}

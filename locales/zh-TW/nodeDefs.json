@@ -1,0 +1,19 @@
+{
+  "LoRADiscoveryHub": {
+    "inputs": {
+      "selection": {
+        "name": "選取項目"
+      }
+    },
+    "outputs": {
+      "2": {
+        "name": "觸發詞",
+        "tooltip": "連接至 Prompt Studio。"
+      },
+      "3": {
+        "name": "已套用的 LoRA",
+        "tooltip": "提供給 Export Studio 的 JSON 清單，依載入順序列出實際套用的 LoRA。"
+      }
+    }
+  }
+}
